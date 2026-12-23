@@ -1,18 +1,13 @@
-# Track only reviewed code, documentation and the synthetic example.
+# Keep local inputs and reconstruction outputs private by default.
 *
 !/.gitignore
 !/README.md
 !/CITATION.cff
 !/requirements.txt
-!/batch_fpm.py
-!/demo.py
-!/test_batch_fpm.py
-!/plot_comparison.py
-!/examples/
-!/examples/synthetic/
-!/examples/synthetic/example.npz
-!/examples/synthetic/result.npz
-!/examples/synthetic/comparison.png
 !/reference.py
 !/research_layers.py
 !/test_reference.py
+!/plot_results.py
+!/figures/
+!/figures/simulation.png
+!/figures/usaf.png
