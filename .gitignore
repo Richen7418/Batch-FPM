@@ -13,3 +13,6 @@
 !/examples/synthetic/example.npz
 !/examples/synthetic/result.npz
 !/examples/synthetic/comparison.png
+!/reference.py
+!/research_layers.py
+!/test_reference.py
