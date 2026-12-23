@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this implementation, please cite the paper below."
+title: "Batch-FPM"
+type: software
+repository-code: "https://github.com/Richen7418/Batch-FPM"
+authors: &authors
+  - family-names: Sun
+    given-names: Ruiqing
+  - family-names: Yang
+    given-names: Delong
+  - family-names: Su
+    given-names: Yiyan
+  - family-names: Hao
+    given-names: Qun
+  - family-names: Zhang
+    given-names: Shaohui
+preferred-citation:
+  type: article
+  title: "Batch-FPM: Random Batch-Update Multi-Parameter Physical Fourier Ptychography Neural Network"
+  authors: *authors
+  journal: "IEEE Transactions on Computational Imaging"
+  volume: 11
+  start: 864
+  end: 871
+  year: 2025
+  doi: "10.1109/TCI.2025.3574887"
