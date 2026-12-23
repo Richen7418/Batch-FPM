@@ -1,4 +1,4 @@
-# Only the reviewed source and documentation are tracked by default.
+# Track only reviewed code, documentation and the synthetic example.
 *
 !/.gitignore
 !/README.md
@@ -7,3 +7,9 @@
 !/batch_fpm.py
 !/demo.py
 !/test_batch_fpm.py
+!/plot_comparison.py
+!/examples/
+!/examples/synthetic/
+!/examples/synthetic/example.npz
+!/examples/synthetic/result.npz
+!/examples/synthetic/comparison.png
